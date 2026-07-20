@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Large vector databases
+vector_store/
+faiss_index/
+chroma_db/
+
+# Temporary files
+temp/
+tmp/
+
+# Data
+data/
+
+# Test Files
+tests/
+
+# Debug Files
+debug/
+
+# Duplicate scripts
+alternate/
